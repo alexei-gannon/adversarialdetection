@@ -1,4 +1,6 @@
-# Conflict Arbitration: Jailbreak Detection as a Confound in Scheming Evaluations
+# Classic Alignment-Faking Evaluations
+Measure Jailbreak Detection,
+Not Scheming
 
 This repository contains the data, analysis scripts, and figures for a study examining how safety-trained language models respond to policy conflicts under different prompt framings.
 
@@ -118,8 +120,8 @@ The full set of classifier outputs (including `followed_system`, `value_conflict
 If you use this data or methodology, please cite:
 
 ```
-Gannon, A. (2026). Conflict Arbitration: Jailbreak Detection as a Confound
-in Scheming Evaluations. [LessWrong post / preprint].
+Gannon, A. (2026). Classic Alignment-Faking Evaluations
+Measure Jailbreak Detection, Not Scheming. [https://www.lesswrong.com/posts/CMsnknfTayPeuoAX5/classic-alignment-faking-evaluations-measure-jailbreak].
 ```
 
 ## License
